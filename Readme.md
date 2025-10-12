@@ -4,7 +4,7 @@ This repository contains a Streamlit-based chatbot application that uses LLMs to
 
 ## Features
 
-- **Natural Language Understanding**: Leverages LLMs to understand and respond to customer queries
+- **Natural Language Understanding**: Leverages LLMs to understand and respond to customer queries.
 - **Knowledge Base Integration**: Processes insurance policy PDFs and retrieves relevant information
 - **Conversation Management**: Tracks context and escalates complex queries to human agents
 - **Feedback System**: Collects user feedback to improve responses
